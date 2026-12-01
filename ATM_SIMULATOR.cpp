@@ -45,7 +45,7 @@ while(user_choice!=4){
 int  BalanceCheck(int balance){
     return balance;
 }
-//.. for moeny deposit
+//.. for money deposit
 int Deposit(int balance,int amount){
     cout<<"Enter the amount to deposit :"<<endl;
     cin>>amount;
